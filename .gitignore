@@ -1,0 +1,33 @@
+# Large models and checkpoints
+models/
+models/sd/
+
+# Python virtual environment
+animeforge_env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# App data
+assets/*.png
+assets/*.jpg
+generated_images/

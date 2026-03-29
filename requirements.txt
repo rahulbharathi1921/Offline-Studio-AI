@@ -1,0 +1,9 @@
+accelerate
+dash
+dash-bootstrap-components
+diffusers
+pillow
+pillow-heif
+transformers
+# Install PyTorch separately from the official CUDA index URL.
+# xformers is optional on Windows and can replace CUDA PyTorch with a CPU build.
